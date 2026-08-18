@@ -1,0 +1,425 @@
+// 스토리 데이터 전용 모듈 — 대사/미션/사료 인용
+// DialogueLine = { speaker, text, mood? }  |  Mission = SPEC 참조
+
+export const PROLOGUE = [
+  { speaker: 'narrator', text: '1591년 봄. 바다 건너 왜국에서 심상치 않은 바람이 불어오고 있었다. 백 년 전란을 끝낸 도요토미 히데요시의 눈은, 이제 조선과 명나라를 향해 있었다.', mood: 'calm' },
+  { speaker: 'ryu', text: '전하께 아뢰어 그대를 전라좌도 수군절도사로 천거하였네. 정읍 현감에서 수사라… 파격이라 조정이 시끄러우나, 내 눈이 틀리지 않았음을 그대가 증명해 주게.', mood: 'calm' },
+  { speaker: 'yi', text: '대감의 뜻, 무겁게 받겠습니다. 소인은 자리를 탐하지 않습니다. 다만 그 자리가 바다를 지키는 자리라면, 목숨으로 지키겠습니다.', mood: 'resolve' },
+  { speaker: 'narrator', text: '1591년 2월, 이순신은 여수 좌수영에 부임했다. 무너진 성벽을 고치고, 군량을 쌓고, 활터를 세우고, 쇠사슬로 물목을 걸었다. 남들이 태평성대를 노래할 때였다.', mood: 'calm' },
+  { speaker: 'gwon', text: '수사 나리, 왜국 상인들의 출입이 부쩍 잦아졌습니다. 조총이라는 신무기를 사들이고, 물길을 그려 가는 자들도 있다 합니다.', mood: 'grim' },
+  { speaker: 'yi', text: '폭풍은 오기 전이 가장 고요한 법이다. 전선을 정비하고 격군을 조련하라. 하루도 헛되이 보내지 마라.', mood: 'grim' },
+  { speaker: 'eo', text: '남해의 물길이라면 소인의 손금과 같습니다. 여울목 하나, 암초 하나까지 그려 올리겠습니다. 바다에서 싸우려거든 먼저 바다를 알아야 하지요.', mood: 'calm' },
+  { speaker: 'yi', text: '고맙소, 어공. 바다에서 싸우는 자에게 물길은 칼보다 먼저요.', mood: 'calm' },
+  { speaker: 'narrator', text: '그리고 좌수영 선소에서는, 군관 나대용과 장인들의 손끝에서 기이한 배 한 척이 자라나고 있었다.', mood: 'calm' },
+  { speaker: 'song', text: '지붕을 판자로 덮고 그 위에 쇠송곳을 박은 배라니… 군졸들이 거북이 같다 하여 귀선(龜船)이라 부릅니다.', mood: 'calm' },
+  { speaker: 'yi', text: '왜적은 배를 붙이고 뛰어들어 칼로 싸우려 들 것이다. 하면 — 뛰어들 곳을 없애면 된다. 이 배가 적진 한복판을 깨뜨릴 것이다.', mood: 'resolve' },
+  { speaker: 'narrator', text: '1592년 4월 12일. 거북선의 지자포와 현자포가 시험 발사되었다. 용머리가 처음으로 불을 뿜었다.', mood: 'calm' },
+  { speaker: 'narrator', text: '그리고 바로 다음 날, 4월 13일 — 왜군 선봉 일만 팔천이 부산포 앞바다를 새까맣게 덮었다. 임진왜란의 시작이었다.', mood: 'grim' },
+  { speaker: 'song', text: '수사 나리! 부산진이 무너졌습니다! 동래성도… 송상현 부사께서 성과 함께 순절하셨다 합니다!', mood: 'fury' },
+  { speaker: 'yi', text: '…올 것이 왔구나.', mood: 'grim' },
+  { speaker: 'yi', text: '전군에 이르라. 전선을 정비하고 명을 기다리라. 우리가 이 바다를 내주면, 조선 팔도가 통째로 적의 길이 된다.', mood: 'resolve' },
+  { speaker: 'narrator', text: '1592년 5월 4일 새벽. 판옥선 스물네 척과 협선들이 여수 앞바다를 떠났다. 조선 수군 — 첫 출정이었다.', mood: 'resolve' },
+];
+
+export const ENDING = [
+  { speaker: 'narrator', text: '1598년 11월 19일 아침. 노량의 바다가 다시 잠잠해졌을 때, 왜선 이백여 척이 불타 가라앉아 있었다. 칠 년의 전쟁이 끝난 것이다.', mood: 'calm' },
+  { speaker: 'narrator', text: '그리고 그 마지막 아침 — 조선 수군의 대장선에는, 통제사의 깃발이 조용히 내려져 있었다.', mood: 'grim' },
+  { speaker: 'king', text: '…경의 충의는 해와 달과 더불어 빛날 것이다. 나라가 경에게 빚진 것을, 과인은 끝내 갚을 길이 없구나.', mood: 'grim' },
+  { speaker: 'narrator', text: '조정은 이순신에게 우의정을 추증하고, 뒤에 선무공신 일등에 녹훈하였다. 시호는 충무(忠武) — 나라를 지킨 무(武)라는 뜻이다.', mood: 'calm' },
+  { speaker: 'ryu', text: '그는 재주가 때를 만나지 못한 사람이었다. 나는 징비록에 그리 적었다. 지난 일을 징계하여 뒷날의 근심을 삼가라고 — 다시는 이런 전쟁이 없기를 바라며.', mood: 'grim' },
+  { speaker: 'narrator', text: '운구 행렬이 아산으로 향하는 길마다 백성들이 뛰쳐나와 통곡하니, 수레가 나아가지 못할 지경이었다. 늙은이와 아이들이 길바닥에 엎드려 울었다.', mood: 'grim' },
+  { speaker: 'narrator', text: '스물세 번 싸워, 스물세 번 이겼다. 그는 단 한 번도 바다를 내주지 않았다.', mood: 'resolve' },
+  { speaker: 'narrator', text: '가진 것은 언제나 적었다. 열세 척으로 백삼십 척을 막았고, 모함에는 침묵으로, 백의종군에는 다시 바다로 답했다.', mood: 'calm' },
+  { speaker: 'narrator', text: '필사즉생 필생즉사(必死則生 必生則死) — 죽고자 하면 살 것이요, 살고자 하면 죽을 것이다.', mood: 'resolve' },
+  { speaker: 'narrator', text: '한 사람이 지킨 바다가, 나라를 지켰다.', mood: 'resolve' },
+  { speaker: 'narrator', text: '이 뱃길을 끝까지 함께한 그대에게 — 그리고 사백여 년 전 그 바다 위에 섰던 이름 없는 격군과 사부, 수졸 들에게 이 항해를 바친다.', mood: 'calm' },
+  { speaker: 'narrator', text: '불멸의 바다 — 충무공 이순신. 1545 ~ 1598.', mood: 'calm' },
+];
+
+export const CAMPAIGN = [
+  {
+    id: 'okpo',
+    title: '옥포 해전',
+    subtitle: '첫 승전',
+    year: '1592년 5월',
+    briefing: [
+      '1592년 4월 13일, 왜군 십오만이 부산에 상륙했다. 부산진과 동래성이 하루 만에 무너졌고, 적의 선봉은 스무 날 만에 한양을 삼켰다. 경상우수사 원균의 함대는 싸워 보지도 못한 채 흩어져 남은 배는 겨우 네 척 — 이제 조선의 바다에는 전라좌수영 함대만이 남았다.',
+      '척후장 김완의 보고에 따르면, 도도 다카토라 휘하의 왜선 삼십여 척이 거제 옥포만에 정박해 있다. 적은 뭍에 올라 마을을 불태우며 노략질에 여념이 없다. 바다 위의 적은 지금 가장 허술하다. 만의 어귀를 막으면 독 안에 든 쥐다.',
+      '왜군의 장기는 등선육박 — 배를 붙이고 뛰어들어 칼로 싸우는 것이다. 절대 적이 뱃전에 붙게 하지 마라. 판옥선의 두꺼운 선체와 화포의 사거리를 믿고, 거리를 벌린 채 현측 일제사격으로 적선을 부수어라.',
+      '이번 싸움은 조선 수군의 첫 싸움이다. 이기면 군사들은 이길 수 있음을 알게 되고, 백성들은 바다가 아직 조선의 것임을 알게 된다. 망령되이 움직이지 마라. 침착하기를 산과 같이 하라.',
+    ],
+    dialogueBefore: [
+      { speaker: 'narrator', text: '1592년 5월 7일 정오, 옥포 앞바다. 척후선이 쏘아 올린 신기전이 하늘에 붉은 꼬리를 그렸다.', mood: 'calm' },
+      { speaker: 'song', text: '수사 나리, 척후장 김완의 신호입니다! 옥포만 안에 왜선 삼십여 척 — 적은 뭍에 올라 마을을 약탈하고 있습니다!', mood: 'grim' },
+      { speaker: 'won', text: '무엇을 기다리는 게요! 당장 들이쳐 놈들의 목을 베어야 할 것 아니오! 나는 경상 수군의 원수를 갚아야겠소!', mood: 'fury' },
+      { speaker: 'yi', text: '원 수사. 급히 먹는 밥이 목에 걸리는 법이오. 적선이 만 안에 갇혀 있으니, 어귀만 막으면 달아날 길이 없소.', mood: 'calm' },
+      { speaker: 'eo', text: '만 안쪽은 물이 얕으나 어귀는 판옥선이 돌기에 넉넉합니다. 물때도 우리 편입니다. 지금 들어가면 썰물 전에 끝을 볼 수 있습니다.', mood: 'calm' },
+      { speaker: 'gwon', text: '각 선에 전령을 보냈습니다. 사부들은 활시위를 얹었고 포수들은 화약을 쟀습니다. 명만 내리시면 됩니다.', mood: 'resolve' },
+      { speaker: 'yi', text: '모든 장수와 군사는 들으라. 망령되이 움직이지 마라. 침착하고 무겁기를 산과 같이 하라(勿令妄動 靜重如山).', mood: 'resolve' },
+      { speaker: 'yi', text: '북을 울려라. 조선 수군의 첫 싸움이다.', mood: 'resolve' },
+      { speaker: 'song', text: '격군들, 노를 잡아라! 북소리에 맞춰 — 전진!', mood: 'fury' },
+      { speaker: 'narrator', text: '판옥선들이 만 어귀로 미끄러져 들어갔다. 노략질에 취해 있던 왜군들이 허둥지둥 배로 뛰어들었다.', mood: 'grim' },
+    ],
+    dialogueAfter: [
+      { speaker: 'narrator', text: '왜선 스물여섯 척이 불타 가라앉았다. 조선 수군의 피해는 — 부상 한 사람. 완벽한 승리였다.', mood: 'calm' },
+      { speaker: 'song', text: '이겼습니다! 나리, 우리가 이겼습니다! 왜적의 배가 종잇장처럼 부서졌습니다!', mood: 'resolve' },
+      { speaker: 'yi', text: '함성을 아껴라. 이 승리는 시작일 뿐이다. 적의 본대는 아직 이 바다를 새까맣게 덮고 있다.', mood: 'calm' },
+      { speaker: 'won', text: '장계에는 내 이름도 함께 올리는 것이오? 경상 수군도 분명히 싸웠소이다.', mood: 'fury' },
+      { speaker: 'yi', text: '싸운 자의 공은 빠짐없이 적을 것이오. …다만 공을 다투는 일로 군심을 어지럽히지는 마시오, 원 수사.', mood: 'grim' },
+      { speaker: 'gwon', text: '군졸들이 오늘 처음 알았습니다 — 왜적도 이길 수 있다는 것을. 그것이 오늘 얻은 가장 큰 전리품입니다.', mood: 'calm' },
+      { speaker: 'narrator', text: '그날 밤 이순신은 장계를 썼다. 승전의 공은 부하 장졸 한 사람 한 사람에게 돌리고, 제 이름은 낮추었다.', mood: 'calm' },
+    ],
+    diaryQuote: '"맑음. 새벽에 배를 띄워 곧장 옥포 앞바다로 나아갔다. 여러 장수에게 이르기를 — 망령되이 움직이지 말라, 침착하기를 산과 같이 하라 하였다." — 「난중일기, 1592년 5월」',
+    playerShip: 'panokseon',
+    allies: [
+      { type: 'panokseon', name: '녹도만호 정운', count: 1 },
+      { type: 'panokseon', name: '사도첨사 김완', count: 1 },
+      { type: 'panokseon', name: '광양현감 어영담', count: 1 },
+    ],
+    waves: [
+      {
+        delay: 4,
+        ships: [
+          { type: 'kobaya', profile: 'boarder', count: 3 },
+          { type: 'sekibune', profile: 'boarder', count: 2 },
+        ],
+        announce: '왜선 발견! 옥포만의 적이 닻을 올린다!',
+      },
+      {
+        delay: 80,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 3 },
+          { type: 'kobaya', profile: 'boarder', count: 2 },
+        ],
+        announce: '적의 두 번째 무리다! 뱃전에 붙게 하지 마라!',
+      },
+      {
+        delay: 160,
+        ships: [
+          { type: 'sekibune', profile: 'gunner', count: 2 },
+          { type: 'atakebune', profile: 'flagship', count: 1 },
+        ],
+        announce: '적장선이 나섰다! 아타케부네를 격침하라!',
+      },
+    ],
+    environment: {
+      preset: 'day',
+      stormLevel: 0.08,
+      islands: [
+        { x: -520, z: 620, r: 230, h: 120 },
+        { x: 430, z: 520, r: 170, h: 90 },
+        { x: -120, z: 980, r: 280, h: 150 },
+        { x: 640, z: -260, r: 150, h: 70 },
+      ],
+    },
+    special: null,
+    objectives: {
+      main: '옥포만의 왜선을 모두 격침하라',
+      sub: '망령되이 움직이지 마라 — 침착하기를 산과 같이',
+    },
+    victoryText: '왜선을 모조리 격침했다. 옥포 승첩 — 임진년 바다의 첫 승리다. 군사들의 함성이 만을 뒤흔든다.',
+    defeatText: '대장선이 바다에 잠긴다… 조선 수군의 첫 출정이 꺾였다. 그러나 바다는 아직 싸움을 끝내지 않았다.',
+  },
+
+  {
+    id: 'hansan',
+    title: '한산도 대첩',
+    subtitle: '학익진',
+    year: '1592년 7월',
+    briefing: [
+      '옥포·당포·당항포의 잇단 패전 소식에 도요토미 히데요시는 크게 노하여 수군 총공세를 명했다. 용인에서 이천 군사로 조선군 오만을 무너뜨린 와키자카 야스하루가, 정예 왜선 일흔세 척을 이끌고 견내량에 집결했다.',
+      '견내량은 폭이 좁고 암초가 많아 몸집 큰 판옥선이 마음껏 돌 수 없고, 몰린 적은 뭍으로 달아나기 쉽다. 하여 싸움터는 우리가 고른다 — 물 깊고 너른 한산도 앞바다다. 판옥선 몇 척이 미끼가 되어 적을 끌어낼 것이다.',
+      '적이 너른 바다로 쏟아져 나오면 함대는 학이 날개를 펴듯 반원으로 적을 감싼다. 모든 판옥선이 현측을 적에게 돌리고 일제히 총통을 퍼붓는 진법 — 학익진이다. 때가 무르익으면 명을 내려라(Shift). 전 함대가 일제사격으로 답할 것이다.',
+      '그대의 대장선은 거북선이다. 철갑 지붕은 적의 조총과 불화살을 튕겨 내고, 뱃머리 충각은 적선의 허리를 부순다. 돌진(Space)으로 적진 한복판을 꿰뚫어 진형을 흩어 놓아라.',
+    ],
+    dialogueBefore: [
+      { speaker: 'narrator', text: '1592년 7월. 와키자카 야스하루의 정예 일흔세 척이 견내량 좁은 물길에 돛을 내렸다. 서쪽 바다로 나아갈 마지막 관문 앞이었다.', mood: 'calm' },
+      { speaker: 'wakizaka', text: '용인에서 나는 이천으로 오만을 흩었다. 바다의 이순신이라… 소문값을 하는지, 그 목을 내 손으로 달아 보겠다.', mood: 'fury' },
+      { speaker: 'narrator', text: '견내량 — 폭이 좁고 암초가 우글거리는 물길. 이순신은 해도를 오래 들여다보았다.', mood: 'calm' },
+      { speaker: 'yi', text: '견내량은 좁고 얕아 판옥선이 마음껏 돌 수 없다. 싸울 곳은 내가 고른다 — 한산도 앞, 너른 바다다.', mood: 'resolve' },
+      { speaker: 'eo', text: '미끼가 필요합니다. 판옥선 대여섯 척이 어귀까지 들어가 싸움을 걸고, 쫓기는 척 물러나면 됩니다. 물길은 소인이 잡겠습니다.', mood: 'calm' },
+      { speaker: 'gwon', text: '와키자카는 성정이 급하고 승기에 취한 자라 들었습니다. 반드시 뭅니다.', mood: 'calm' },
+      { speaker: 'yi', text: '적이 따라 나오면 전 함대는 학이 날개를 펴듯 에워싼다. 학익진이다. 단 한 척도 견내량으로 되돌려 보내지 마라.', mood: 'resolve' },
+      { speaker: 'song', text: '귀선은 어찌합니까? 처음으로 큰 바다에서 진짜 싸움을 치르게 됩니다.', mood: 'calm' },
+      { speaker: 'yi', text: '귀선은 진의 부리다. 내 몸소 올라 선봉에 서겠다. 용머리가 향하는 곳이 곧 창끝이다.', mood: 'resolve' },
+      { speaker: 'narrator', text: '1592년 7월 8일. 미끼를 문 와키자카의 함대가 견내량을 쏟아져 나왔다. 한산 앞바다가 그들을 기다리고 있었다.', mood: 'grim' },
+    ],
+    dialogueAfter: [
+      { speaker: 'narrator', text: '왜선 일흔세 척 가운데 마흔일곱 척이 부서지고 열두 척이 사로잡혔다. 와키자카는 남은 배 몇 척으로 겨우 목숨만 건져 달아났다.', mood: 'calm' },
+      { speaker: 'song', text: '학의 날개가 바다를 덮었습니다! 이런 진법은 고금의 병서에도 없었을 것입니다!', mood: 'resolve' },
+      { speaker: 'yi', text: '진은 그릇일 뿐이다. 그 그릇을 채운 것은 노를 저은 격군들과, 총통을 쏜 사부들이다. 공은 그들의 것이다.', mood: 'calm' },
+      { speaker: 'gwon', text: '이 한 번의 싸움으로 적의 수륙병진이 꺾였습니다. 평양까지 올라간 적도 이제 바닷길로는 군량 한 섬 받지 못합니다.', mood: 'calm' },
+      { speaker: 'narrator', text: '한산도 대첩 — 이 하루의 싸움이 전쟁의 물줄기를 바꾸었다. 왜 수군은 다시는 함부로 서쪽 바다를 넘보지 못했다.', mood: 'resolve' },
+      { speaker: 'narrator', text: '조정은 이순신을 정헌대부로 올렸다. 그러나 그는 일기에 다만 이렇게 적었다 — 「하늘의 도움이었다」.', mood: 'calm' },
+    ],
+    diaryQuote: '"견내량은 물이 얕고 목이 좁아 싸울 곳이 못 되기에, 한산 앞 너른 바다로 적을 꾀어내어 학익진을 펼치고 일시에 총통을 쏘았다." — 「난중일기, 1592년 7월」',
+    playerShip: 'geobukseon',
+    allies: [
+      { type: 'panokseon', name: '전라우수사 이억기', count: 1 },
+      { type: 'panokseon', name: '순천부사 권준', count: 1 },
+      { type: 'panokseon', name: '녹도만호 정운', count: 1 },
+      { type: 'panokseon', name: '광양현감 어영담', count: 1 },
+      { type: 'panokseon', name: '사도첨사 김완', count: 1 },
+    ],
+    waves: [
+      {
+        delay: 5,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 4 },
+          { type: 'kobaya', profile: 'boarder', count: 2 },
+        ],
+        announce: '견내량의 왜선이 미끼를 물었다! 한산 앞바다로 끌어내라!',
+      },
+      {
+        delay: 85,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 4 },
+          { type: 'sekibune', profile: 'gunner', count: 2 },
+        ],
+        announce: '적 본대가 따라붙는다! 학의 날개를 펼 때가 온다!',
+      },
+      {
+        delay: 170,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 3 },
+          { type: 'kobaya', profile: 'boarder', count: 2 },
+          { type: 'atakebune', profile: 'gunner', count: 2 },
+        ],
+        announce: '아타케부네가 대열에 합류했다! 포위를 좁혀라!',
+      },
+      {
+        delay: 250,
+        ships: [
+          { type: 'atakebune', profile: 'flagship', count: 1 },
+          { type: 'sekibune', profile: 'gunner', count: 2 },
+        ],
+        announce: '와키자카의 기함이 나타났다! 한 척도 돌려보내지 마라!',
+      },
+    ],
+    environment: {
+      preset: 'day',
+      stormLevel: 0.15,
+      islands: [
+        { x: -560, z: 520, r: 240, h: 130 },
+        { x: 520, z: 640, r: 200, h: 110 },
+        { x: 40, z: 1150, r: 320, h: 170 },
+        { x: -680, z: -300, r: 160, h: 80 },
+      ],
+    },
+    special: 'hakikjin',
+    objectives: {
+      main: '한산 앞바다로 유인된 왜선을 섬멸하라',
+      sub: 'Shift — 때가 오면 학익진을 전개하라',
+    },
+    victoryText: '학의 날개가 적을 삼켰다. 한산도 대첩 — 왜 수군의 척추가 부러졌다.',
+    defeatText: '학익진이 무너졌다. 한산 앞바다가 붉게 물들었다… 다시 진을 짜야 한다.',
+  },
+
+  {
+    id: 'myeongnyang',
+    title: '명량 해전',
+    subtitle: '울돌목의 기적',
+    year: '1597년 9월',
+    briefing: [
+      '1597년, 정유재란. 조정의 모함과 무고로 통제사는 한산 통제영에서 압송되어 옥에 갇혔고, 고문 끝에 계급도 이름도 없는 백의종군의 길을 걸었다. 그 사이 칠천량 밤바다에서 조선 수군은 하룻밤에 전멸했다. 삼도의 함대 백육십여 척이 사라졌고, 원균은 달아나다 죽었다.',
+      '다시 통제사가 되었을 때 남은 것은 판옥선 열두 척뿐이었다. 임금은 수군을 폐하고 육군에 합류하라 명했으나, 통제사는 장계를 올렸다 — 신에게는 아직 열두 척의 배가 있사옵니다(今臣戰船 尙有十二). 여기에 한 척이 더해져, 이제 열세 척이 조선 수군의 전부다.',
+      '싸움터는 명량 — 울돌목이다. 진도와 화원반도 사이, 물살이 바위에 부딪혀 운다 하여 울돌목이라 부르는 좁은 해협. 조류는 하루 네 번 뒤집히고, 역류를 탄 배는 노를 저어도 뒤로 밀린다. 지금 물살은 적의 편이다 — 그러나 때가 되면 반드시 뒤집힌다. 그때까지 물목을 틀어막고 버텨라.',
+      '적은 구루시마 미치후사가 이끄는 선봉 백삼십여 척. 그 뒤로 삼백 척이 더 있다. 허나 물길이 좁아 적은 한꺼번에 덤비지 못한다. 이 좁음이 우리의 성벽이다. 죽고자 하면 살고, 살고자 하면 죽는다.',
+    ],
+    dialogueBefore: [
+      { speaker: 'narrator', text: '1597년. 모함과 무고로 이순신은 삼도수군통제사의 자리에서 끌려 내려와 옥에 갇혔다. 고문 끝에 살아남아 — 백의종군. 계급도 이름도 없는 종군이었다.', mood: 'grim' },
+      { speaker: 'narrator', text: '그 사이 칠천량에서 조선 수군은 하룻밤에 전멸했다. 백육십 척의 배가 바다 밑에 가라앉았고, 원균은 뭍으로 달아나다 죽었다.', mood: 'grim' },
+      { speaker: 'king', text: '「…이제 상중(喪中)의 그대를 다시 일으켜 삼도수군통제사로 삼노라. 수군이 미약하니, 배를 버리고 뭍에 올라 육군을 도우라.」', mood: 'calm' },
+      { speaker: 'yi', text: '신에게는 아직 열두 척의 배가 있사옵니다(今臣戰船 尙有十二). 죽을힘을 다해 막아 싸운다면, 오히려 해볼 만하옵니다. 전선이 비록 적으나 — 신이 죽지 않는 한, 적이 감히 우리를 업신여기지 못할 것이옵니다.', mood: 'resolve' },
+      { speaker: 'narrator', text: '명량 — 울돌목. 폭 삼백 보의 좁은 물길에 조선에서 가장 사나운 조류가 운다. 판옥선 열세 척이 그 길목에 닻을 내렸다.', mood: 'grim' },
+      { speaker: 'kurushima', text: '물살이 사납다 한들, 배 열세 척이 무엇을 하겠는가. 당포에서 죽은 내 형의 원수 — 이순신의 목은 내가 거둔다.', mood: 'fury' },
+      { speaker: '준사', text: '통제사 나리, 왜진에서 넘어온 준사이옵니다. 적의 선봉은 백삼십 척, 그 뒤로 삼백 척이 더 옵니다. 선봉장은 구루시마 미치후사 — 물길을 아는 해적 출신이니 부디 조심하소서.', mood: 'grim' },
+      { speaker: 'song', text: '군사들이 떨고 있습니다. 배는 열셋… 적은 백삼십입니다. 다들 죽으러 가는 길이라 수군거립니다.', mood: 'grim' },
+      { speaker: 'yi', text: '병법에 이르기를 — 죽고자 하면 살고, 살고자 하면 죽는다(必死則生 必生則死). 한 사람이 길목을 지키면 족히 천 명도 두렵게 할 수 있다.', mood: 'resolve' },
+      { speaker: 'yi', text: '나는 이 울돌목의 물길을 믿고, 그대들을 믿는다. 조류가 뒤집힐 때까지 — 단 한 발도 물러서지 마라. 대장선이 맨 앞에 선다.', mood: 'resolve' },
+      { speaker: 'narrator', text: '1597년 9월 16일 새벽. 안개 걷힌 해협 너머, 수평선이 왜선의 돛으로 하얗게 일어섰다.', mood: 'grim' },
+    ],
+    dialogueAfter: [
+      { speaker: 'narrator', text: '조류가 뒤집힌 울돌목은 왜선들의 무덤이 되었다. 서로 부딪혀 부서진 배들이 소용돌이 속으로 빨려 들어갔다.', mood: 'calm' },
+      { speaker: '준사', text: '저기! 붉은 비단 갑옷이 물에 떠 있습니다 — 구루시마 미치후사입니다! 적장이 틀림없습니다!', mood: 'fury' },
+      { speaker: 'yi', text: '건져 올려 돛대에 걸어라. 적이 제 장수의 최후를 똑똑히 보게 하라.', mood: 'grim' },
+      { speaker: 'narrator', text: '적장의 죽음을 본 왜 함대는 기세가 꺾여 물러났다. 왜선 서른한 척이 부서졌다. 열세 척의 판옥선은 — 단 한 척도 잃지 않았다.', mood: 'resolve' },
+      { speaker: 'song', text: '하늘이 도우셨습니다, 나리. 하늘이 이 바다를 버리지 않으셨습니다.', mood: 'calm' },
+      { speaker: 'yi', text: '실로 천행(天幸)이었다. …허나 하늘은 스스로 버티는 자를 도울 뿐이다. 오늘 밤은 군사들을 배불리 먹여라.', mood: 'calm' },
+      { speaker: 'narrator', text: '그날 밤, 그는 일기에 짧게 적었다 — 「이는 실로 천행이다(此實天幸)」.', mood: 'calm' },
+    ],
+    diaryQuote: '"병법에 이르기를, 죽고자 하면 살고 살고자 하면 죽는다 하였다. 한 사람이 길목을 지키면 족히 천 명도 두렵게 할 수 있다." — 「난중일기, 1597년 9월 15일」',
+    playerShip: 'panokseon',
+    allies: [
+      { type: 'panokseon', name: '중군장 김응함', count: 1 },
+      { type: 'panokseon', name: '거제현령 안위', count: 1 },
+      { type: 'panokseon', name: '녹도만호 송여종', count: 1 },
+      { type: 'panokseon', name: '전라우수사 김억추', count: 1 },
+    ],
+    waves: [
+      {
+        delay: 6,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 4 },
+          { type: 'kobaya', profile: 'boarder', count: 3 },
+        ],
+        announce: '적선 백삼십 척, 울돌목으로 몰려온다!',
+      },
+      {
+        delay: 60,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 5 },
+          { type: 'kobaya', profile: 'boarder', count: 2 },
+        ],
+        announce: '두 번째 무리다! 물살을 등지고 버텨라!',
+      },
+      {
+        delay: 120,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 4 },
+          { type: 'sekibune', profile: 'gunner', count: 2 },
+          { type: 'atakebune', profile: 'flagship', count: 1 },
+        ],
+        announce: '구루시마의 기함이 온다! 적장선을 노려라!',
+      },
+      {
+        delay: 190,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 4 },
+          { type: 'kobaya', profile: 'boarder', count: 2 },
+        ],
+        announce: '아직 끝나지 않았다! 물목을 사수하라!',
+      },
+      {
+        delay: 255,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 3 },
+          { type: 'sekibune', profile: 'gunner', count: 2 },
+          { type: 'atakebune', profile: 'gunner', count: 1 },
+        ],
+        announce: '적의 기세가 꺾였다! 이제 — 밀어붙여라!',
+      },
+    ],
+    environment: {
+      preset: 'dawn',
+      stormLevel: 0.35,
+      islands: [
+        { x: -350, z: 80, r: 240, h: 190 },
+        { x: 355, z: 40, r: 230, h: 170 },
+        { x: -390, z: 760, r: 260, h: 150 },
+        { x: 410, z: 700, r: 240, h: 140 },
+        { x: -30, z: -650, r: 200, h: 120 },
+      ],
+      current: { x: 3.2, z: -1.2 },
+    },
+    special: 'current_shift',
+    objectives: {
+      main: '울돌목 물목을 지켜라 — 밀려오는 적을 모두 막아내라',
+      sub: '조류가 뒤집힐 때까지 버텨라',
+    },
+    victoryText: '열세 척이 백삼십 척을 꺾었다. 울돌목의 기적 — 이는 실로 천행이다.',
+    defeatText: '물목이 뚫렸다. 울돌목의 사나운 물살도, 무너진 뱃길을 되돌리지 못했다…',
+  },
+
+  {
+    id: 'noryang',
+    title: '노량 해전',
+    subtitle: '최후의 바다',
+    year: '1598년 11월',
+    briefing: [
+      '1598년 8월, 도요토미 히데요시가 죽었다. 왜군 전군에 철수령이 내려졌다. 칠 년 동안 이 땅을 불태우고 짓밟은 자들이 — 이제 아무 일 없었다는 듯 바다를 건너 돌아가려 한다.',
+      '순천 왜교성에 갇힌 고니시 유키나가는 명 수군 도독 진린에게 뇌물을 바쳐 퇴로를 애걸했고, 사천의 시마즈 요시히로가 왜선 오백 척을 모아 구원에 나섰다. 적의 함대는 노량 물목을 지나 관음포 앞바다로 들어올 것이다.',
+      '달 없는 겨울 밤바다다. 어둠을 틈타 적의 허리를 끊고 화공을 퍼붓는다. 불타는 적선이 우리의 등불이 될 것이다. 밤싸움은 혼전이다 — 포구의 불빛을 살펴 적과 아군을 가려 쏘아라.',
+      '통제사는 하늘에 향을 사르고 빌었다 — 이 원수를 무찌를 수 있다면, 지금 죽어도 여한이 없겠나이다. 조각배 한 척도 돌려보내지 마라(片帆不返). 칠 년 전쟁의 마지막 싸움이다.',
+    ],
+    dialogueBefore: [
+      { speaker: 'narrator', text: '1598년 8월, 도요토미 히데요시가 죽었다. 왜군에 철군령이 내렸다 — 칠 년을 짓밟은 자들이, 이제 곱게 돌아가려 하고 있었다.', mood: 'grim' },
+      { speaker: 'narrator', text: '순천 왜교성의 고니시는 명 도독 진린에게 뇌물을 바쳐 퇴로를 애걸했고, 사천의 시마즈가 오백 척을 모아 구원에 나섰다.', mood: 'grim' },
+      { speaker: 'gwon', text: '명군 도독부에서는 길을 열어 보내자 합니다. 전쟁은 이미 끝났다고… 굳이 피를 더 흘릴 까닭이 없다 합니다.', mood: 'grim' },
+      { speaker: 'yi', text: '조각배 한 척도 돌려보내지 않는다(片帆不返). 저들이 흘리게 한 피가 아직 이 바다에 식지 않았다.', mood: 'fury' },
+      { speaker: 'narrator', text: '그날 밤 통제사는 갑판에 향을 사르고 하늘에 빌었다 — 「이 원수를 무찌른다면, 지금 죽어도 여한이 없겠나이다(此讎若除 死卽無憾)」.', mood: 'resolve' },
+      { speaker: 'song', text: '시마즈의 함대가 노량 물목으로 들어섰습니다. 오백 척… 이것이 마지막 싸움이 될 것입니다.', mood: 'grim' },
+      { speaker: 'yi', text: '관음포에 달빛이 없다. 어둠은 우리의 것이다. 화공을 준비하고, 등화를 감추어라.', mood: 'resolve' },
+      { speaker: 'yi', text: '칠 년이다. 오늘 밤, 이 바다에서 전쟁을 끝낸다.', mood: 'resolve' },
+      { speaker: 'narrator', text: '1598년 11월 19일 새벽, 노량의 겨울 바다. 마지막 싸움의 북이 울렸다.', mood: 'grim' },
+    ],
+    dialogueAfter: [
+      { speaker: 'narrator', text: '새벽하늘이 밝아 올 무렵, 왜선 이백여 척이 불타고 있었다. 관음포에 몰린 적은 필사적으로 퇴로를 열려 발버둥쳤다.', mood: 'grim' },
+      { speaker: 'narrator', text: '그때 — 어지러이 날던 유탄 한 발이 대장선의 갑판을 갈랐다. 통제사가 쓰러졌다.', mood: 'grim' },
+      { speaker: 'yi', text: '싸움이 한창 급하다. 나의 죽음을 알리지 마라(戰方急 愼勿言我死)…', mood: 'calm' },
+      { speaker: 'song', text: '나리! 나리…! …방패로 시신을 가려라. 북채를 다오 — 북소리가 끊겨서는 안 된다.', mood: 'grim' },
+      { speaker: 'narrator', text: '조카 이완이 갑옷을 대신 입고 기를 잡았다. 북소리는 끊기지 않았고, 수군은 통제사의 죽음을 모른 채 끝까지 싸워 이겼다.', mood: 'resolve' },
+      { speaker: 'narrator', text: '싸움이 끝난 뒤에야 곡성이 터졌다. 바다 위의 군사들이 모두 통곡하니, 그 소리가 파도보다 컸다.', mood: 'grim' },
+      { speaker: 'narrator', text: '노량 — 칠 년 전쟁의 마지막 바다. 그리고 충무공 이순신의, 마지막 바다였다.', mood: 'calm' },
+    ],
+    diaryQuote: '"이 원수를 무찌를 수 있다면, 지금 죽어도 여한이 없겠나이다(此讎若除 死卽無憾)." — 「난중일기, 1598년 11월」',
+    playerShip: 'panokseon',
+    allies: [
+      { type: 'panokseon', name: '가리포첨사 이영남', count: 1 },
+      { type: 'panokseon', name: '낙안군수 방덕룡', count: 1 },
+      { type: 'panokseon', name: '흥양현감 고득장', count: 1 },
+      { type: 'panokseon', name: '명 수군 부총병 등자룡', count: 1 },
+      { type: 'panokseon', name: '안골포만호 우수', count: 1 },
+    ],
+    waves: [
+      {
+        delay: 5,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 4 },
+          { type: 'kobaya', profile: 'boarder', count: 2 },
+        ],
+        announce: '관음포의 밤바다에 왜선의 그림자가 가득하다!',
+      },
+      {
+        delay: 70,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 4 },
+          { type: 'sekibune', profile: 'gunner', count: 2 },
+        ],
+        announce: '시마즈의 본대가 물목을 넘는다! 화공을 퍼부어라!',
+      },
+      {
+        delay: 140,
+        ships: [
+          { type: 'sekibune', profile: 'boarder', count: 3 },
+          { type: 'kobaya', profile: 'boarder', count: 2 },
+          { type: 'atakebune', profile: 'gunner', count: 1 },
+        ],
+        announce: '적이 필사적으로 퇴로를 뚫으려 한다! 막아라!',
+      },
+      {
+        delay: 215,
+        ships: [
+          { type: 'sekibune', profile: 'gunner', count: 3 },
+          { type: 'sekibune', profile: 'boarder', count: 2 },
+        ],
+        announce: '불타는 적선이 바다를 밝힌다! 남김없이 격침하라!',
+      },
+      {
+        delay: 285,
+        ships: [
+          { type: 'atakebune', profile: 'flagship', count: 2 },
+          { type: 'sekibune', profile: 'boarder', count: 2 },
+        ],
+        announce: '적장선이다! 칠 년 전쟁의 마지막 싸움이다!',
+      },
+    ],
+    environment: {
+      preset: 'night',
+      stormLevel: 0.3,
+      islands: [
+        { x: -480, z: 700, r: 260, h: 150 },
+        { x: 540, z: 460, r: 210, h: 120 },
+        { x: -140, z: 1100, r: 300, h: 160 },
+        { x: 700, z: -150, r: 170, h: 80 },
+      ],
+    },
+    special: 'night_finale',
+    objectives: {
+      main: '퇴각하는 왜군을 한 척도 돌려보내지 마라',
+      sub: '적장선을 격침하고 칠 년 전쟁을 끝내라',
+    },
+    victoryText: '마지막 왜선이 가라앉았다. 칠 년의 전쟁이, 이 바다에서 끝났다.',
+    defeatText: '관음포의 어둠이 함대를 삼켰다… 그러나 마지막 싸움은 반드시 끝을 보아야 한다.',
+  },
+];

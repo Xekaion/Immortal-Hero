@@ -1,0 +1,20 @@
+{
+  "name": "leesunshin",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "불멸의 바다: 이순신 — 임진왜란 해전 싱글플레이 스토리 게임",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "forge": "node tools/forge_assets.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.8.0",
+    "vite": "^7.1.5"
+  }
+}

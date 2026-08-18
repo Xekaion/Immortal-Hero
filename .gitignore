@@ -1,0 +1,8 @@
+node_modules/
+dist/
+shots/
+tools/__pycache__/
+public/assets/models/generated/*.glb
+public/assets/models/generated/*.manifest.json
+.claude/launch.json
+public/assets/models/generated/manifest.json
